@@ -26,7 +26,7 @@
   <p>
     27 Temmuz 2025<br><br>
     Bu site sadece sana özel.<br>
-    Kalbim, zamanım, her şeyim senin.
+    Kalbim, zamanım, yavrum benim kelebeğim balım benımmmmmmsseeenniiiccccookkkk seeeevviiiyuoorrruuumm her şeyim senin.
   </p>
 </body>
 </html>
